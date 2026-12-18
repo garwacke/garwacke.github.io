@@ -80,6 +80,26 @@ main { width: min(1100px, calc(100% - 48px)); min-height: 65vh; margin: auto; }
 .small-note { margin-top: 25px; color: var(--muted) !important; font-size: 12px; }
 .site-footer { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 22px max(24px, calc((100% - 1100px) / 2)); border-top: 1px solid var(--line); color: #82909c; font-size: 10px; }
 .site-footer a { text-decoration: none; }
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
 @media (max-width: 760px) {
   .header-inner, main { width: min(100% - 36px, 600px); }
   .menu-toggle { display: block; cursor: pointer; }
