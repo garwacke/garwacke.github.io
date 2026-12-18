@@ -32,7 +32,7 @@ main { width: min(1100px, calc(100% - 48px)); min-height: 65vh; margin: auto; }
 .button-primary { background: var(--navy); color: white; } .button-primary:hover { background: var(--blue); color: white; }
 .button-light { background: white; color: var(--navy); } .button-light:hover { background: #e5edf3; color: var(--navy); }
 .text-link, .arrow-link { font-size: 12px; font-weight: 700; text-decoration: none; }
-.profile-image {width: 200px; height: 200px; object-fit: cover; }
+.profile-image {width: 100px; height: auto; }
 .profile-card { padding: 27px; background: #f0f2f1; border: 1px solid #e5e8e6; }
 .portrait-placeholder { display: grid; place-items: center; width: 100%; aspect-ratio: 1.25; background: #dce4e9; color: #637c91; font: 48px var(--serif); }
 .profile-name { margin: 18px 0 0; color: var(--navy); font: 17px var(--serif); }
